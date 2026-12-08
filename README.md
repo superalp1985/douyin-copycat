@@ -208,8 +208,15 @@ douyin-copycat/
 │   └── install.ps1
 └── assets/
     ├── hero.webp
+    ├── poster.webp
     └── pipeline.svg
 ```
+
+## 一图看懂
+
+<p align="center">
+  <img src="assets/poster.webp" alt="douyin-copycat：把爆款带货片拆成可复制流水线" width="380">
+</p>
 
 ## 致谢
 
