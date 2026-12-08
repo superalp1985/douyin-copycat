@@ -1,0 +1,5 @@
+# 抖音爆款素材 CLI 依赖
+# 只依赖 playwright；签名由真实浏览器生成，不引入第三方签名库。
+# 安装： python -m pip install -r requirements.txt
+#        python -m playwright install chromium
+playwright>=1.48.0

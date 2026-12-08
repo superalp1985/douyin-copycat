@@ -1,0 +1,25 @@
+# 凭据与登录态：绝对不入库
+.credentials/
+.chrome-profile/
+*.bin
+cookie*.txt
+storage_state*.json
+
+# Python 环境
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 运行时产物
+out/
+tools/ms-playwright/
+tools/rea-video/
+projects/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

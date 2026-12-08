@@ -1,0 +1,7 @@
+# 统一换行符，避免 Windows 下 CRLF 污染
+* text=auto eol=lf
+
+# 二进制资源不做换行转换
+*.png binary
+*.webp binary
+*.jpg binary
