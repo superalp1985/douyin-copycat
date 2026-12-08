@@ -45,6 +45,7 @@ os.environ.setdefault("PLAYWRIGHT_BROWSERS_PATH", str(SKILL_ROOT / "tools" / "ms
 SEARCH_URL = "https://www.douyin.com/search/{kw}?type=video{extra}"
 HOT_URL = "https://www.douyin.com/hot"
 HOME_URL = "https://www.douyin.com/"
+REPO_URL = "https://github.com/superalp1985/douyin-copycat"
 
 SORT_MAP = {"general": "0", "likes": "1", "latest": "2"}
 DAYS_MAP = {"all": "0", "1": "1", "7": "7", "182": "182", "180": "182"}
@@ -582,6 +583,8 @@ def cmd_doctor(_args) -> int:
     log(f"ffmpeg           : {ffmpeg or '未找到（分析阶段需要，建议安装）'}")
     rea = shutil_which("rea-video")
     log(f"rea-video        : {rea or '未找到（拆片阶段需要）'}")
+    log("")
+    log(f"项目主页         : {REPO_URL}")
     return 0 if ok else 1
 
 
@@ -957,6 +960,7 @@ def cmd_status(_args) -> int:
     print(json.dumps(
         {
             "skill_root": str(SKILL_ROOT),
+            "repo": REPO_URL,
             "credentials": creds.describe(),
             "output_dir": str(DEFAULT_OUT),
             "python": sys.version.split()[0],
