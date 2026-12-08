@@ -220,7 +220,7 @@ douyin-copycat/
 
 ## 致谢
 
-分镜与对白方法论改编自 `viral-video-remix`；逐镜拆解依赖 [rea-video](https://github.com/JuneYaooo/rea-video)。
+逐镜拆解依赖 [rea-video](https://github.com/JuneYaooo/rea-video)。
 
 ## License
 
